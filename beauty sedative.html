@@ -1,0 +1,267 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beauty Sedative | By Bushra</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fff6f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #f5c1cb;
+      padding: 1.5rem 0;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      color: #fff;
+      font-size: 2.2rem;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background-color: #ffe4ec;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 1rem 0;
+      font-size: 1rem;
+    }
+
+    nav a {
+      color: #b84b6d;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #e06b88;
+    }
+
+    section {
+      display: none;
+      padding: 3rem 2rem;
+      text-align: center;
+      animation: fadeIn 0.7s ease;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Home Section */
+    #home {
+      background: linear-gradient(to bottom right, #ffe4ec, #fff);
+      min-height: 70vh;
+    }
+
+    #home h2 {
+      color: #b84b6d;
+      font-size: 2rem;
+    }
+
+    #home p {
+      max-width: 700px;
+      margin: 1rem auto;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    /* About Section */
+    #about {
+      background-color: #fff;
+      max-width: 900px;
+      margin: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    #about h2 {
+      color: #b84b6d;
+      font-size: 2rem;
+    }
+
+    #about p {
+      line-height: 1.8;
+      font-size: 1.05rem;
+      color: #444;
+    }
+
+    /* Gallery Section */
+    #gallery {
+      background-color: #fff6f8;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .gallery-grid div {
+      background-color: #ffe4ec;
+      border-radius: 10px;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      color: #b84b6d;
+      font-style: italic;
+    }
+
+    /* Contact Section */
+    footer {
+      background-color: #f5c1cb;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+      font-size: 0.95rem;
+    }
+
+    footer p {
+      margin: 0.3rem 0;
+    }
+
+    footer span {
+      font-style: italic;
+      color: #fff0f4;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beauty Sedative</h1>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showSection('home')">Home</a>
+    <a href="#" onclick="showSection('about')">About</a>
+    <a href="#" onclick="showSection('gallery')">Gallery</a>
+    <a href="#" onclick="showSection('bookings calender')">Bookings Calender</a>
+  </nav>
+
+  <section id="home" class="active">
+    <img src="WhatsApp Image 2025-10-15 at 11.29.29_0208914e.jpg" alt="Beauty Salon" style="width:50%;height:25%;border-radius:15px;" class="home-image">
+    <h2>Welcome to Beauty Sedative</h2>
+    <p>
+      Step into your sanctuary of elegance and rejuvenation. At <b>Beauty Sedative</b>, we blend the art of beauty with the calm of serenity — creating a safe, luxurious escape just for women. From flawless hair and makeup to tranquil therapy massages, every visit is a celebration of feminine grace and renewal.
+    </p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Founded by <b>Aisha Arnold</b>, <b>Beauty Sedative</b> was created with a vision to empower women through beauty and relaxation. 
+      Our salon focuses exclusively on women, offering an elegant space to unwind and reconnect with yourself. 
+      With a touch of sophistication and a heart full of care, we offer professional services in <b>hair styling</b>, <b>makeup artistry</b>, and <b>massage therapy</b>.
+      <br><br>
+      Every detail, from our soft pink hues to our soothing ambience, is designed to make you feel radiant, confident, and completely at peace.
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <div><img src="c:\Users\llewe\Documents\New Folder\WhatsApp Image 2025-10-15 at 00.19.57_a5b1fc49.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="c:\Users\llewe\Documents\New Folder\WhatsApp Image 2025-10-15 at 00.19.59_02bd6d56.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="c:\Users\llewe\Documents\New Folder\WhatsApp Image 2025-10-15 at 00.20.04_9075b97c.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="c:\Users\llewe\Documents\New Folder\WhatsApp Image 2025-10-15 at 00.20.04_9075b97c.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="c:\Users\llewe\Documents\New Folder\WhatsApp Image 2025-10-15 at 00.19.59_9e6fb7ce.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="c:\Users\llewe\Documents\New Folder\WhatsApp Image 2025-10-15 at 00.19.59_25d1189e.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="WhatsApp Image 2025-10-15 at 00.20.00_64537a43.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="WhatsApp Image 2025-10-15 at 00.20.03_3ecc3353.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="WhatsApp Image 2025-10-15 at 00.20.06_b1d1a032.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="WhatsApp Image 2025-10-15 at 00.20.04_9075b97c.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="WhatsApp Image 2025-10-15 at 00.20.08_74e29c38.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+      <div><img src="WhatsApp Image 2025-10-15 at 00.20.07_af39845f.jpg" alt="Salon look" style="width:100%;height:100%;object-fit:cover;border-radius:10px;"></div>
+    </div>
+  </section>
+
+  <section id="booking calender">
+  <h2>Book Your Appointment</h2>
+
+  <form class="booking-form" action="https://formspree.io/f/mrbyrqjl" method="POST">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="service">Select Service</label>
+    <select id="service" name="service" required>
+      <option value="">-- Choose a service --</option>
+      <option value="hair">Hair</option>
+      <option value="makeup">Makeup</option>
+      <option value="therapy">Therapy Massage</option>
+      <option value="other">Other Massage</option>
+    </select>
+
+    <label for="date">Preferred Date</label>
+    <input type="date" id="date" name="date" required>
+
+    <button type="submit">Book Now</button>
+  </form>
+
+  <p id="thankYouMessage" style="display:none;">
+    💖 Thank you! Your booking has been received. We’ll get back to you soon.
+  </p>
+</section>
+
+  <footer>
+    <p>📞 Tel:+27 76 304 3159 | 📧 beautysedative@gmail.com</p>
+    <p><span>— Website by Bushra</span></p>
+  </footer>
+
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll("section").forEach((section) => {
+        section.classList.remove("active");
+      });
+      document.getElementById(sectionId).classList.add("active");
+    }
+  </script>
+
+  <script>
+document.querySelector(".booking-form").addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  const form = e.target;
+  const thankYou = document.getElementById("thankYouMessage");
+  const formData = new FormData(form);
+
+  const response = await fetch(form.action, 
+  {
+    method: "POST",
+    body: formData,
+    headers: { 'Accept': 'application/json' }
+  });
+
+  if (response.ok) {
+    form.style.display = "none";
+    thankYou.style.display = "block";
+    thankYou.style.animation = "fadeIn 1s ease forwards";
+  } else {
+    alert("Oops! Something went wrong. Please try again.");
+  }
+});
+</script>
+</body>
+</html>
